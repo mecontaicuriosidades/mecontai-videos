@@ -8,3 +8,4 @@
 |---|---|---|---|---|
 | 22/11/2026 15:00 | Os 10 bichos mais insanos do planeta | 8:47 | peixe-bruxa, ácaro Demodex, formigas, tubarão-da-Groenlândia, peixe-pedra, baiacu, fungo zumbi, vespa-do-mar, camarão-pistola, tardígrado | Kokoro (pf_dora) |
 | 29/11/2026 15:00 | 8 segredos do seu corpo que parecem mentira (Ciência Bizarra — corpo humano) | 8:56 | você brilha no escuro, olhos veem ao contrário, coração, cérebro não sente dor, já teve 300 ossos, esqueleto novo a cada 10 anos, fábrica de sangue nos ossos, você já teve rabo | Kokoro (pf_dora@pt-br) |
+| 06/12/2026 15:00 | 10 coisas que seu corpo faz SEM você perceber (Ciência Bizarra — corpo humano) | 10:45 | dedos enrugam de propósito, ácido no estômago, córnea respira do ar, cócegas, pulmões = apartamento, piscadas, segundo cérebro, bactérias, 2 m de DNA, ciclo nasal (nº 1, com teste) | Kokoro (pf_dora@pt-br) |
