@@ -94,7 +94,7 @@ Motivo principal: cada Short recebe ≈1.000 views do público-semente e para; n
 
 ## Decisões para o Wellington aprovar (2026-12-07)
 - **Trocar a meta de data (repetido de 30/11, ainda sem resposta):** 10 mi views até 08/02/2027 está fora de alcance (≈39x abaixo) e a partir de 01/02/2027 o requisito dobra para 20 mi/8.000 h. Proposta: metas intermediárias — 1º Short com 10 mil views até 31/12; 500 inscritos até fev/2027 (libera recursos de fãs/Shopping); 1.000 inscritos até jun/2027. Custo: nenhum.
-- **Vídeo longo semanal:** os longos de 22/11 e 29/11 aparecem com 1 view no YouTube (o Facebook dá ≈200–290). Proposta: pausar o longo até você conferir no Studio por que não há distribuição; usar o tempo para caprichar no 1º quadro dos Shorts. Se o Studio mostrar views reais, o caminho das 4.000 h (8.000 h depois de 01/02) continua inviável no curto prazo: ≈200 views x 4 min = ≈13 h por vídeo.
+- **Vídeo longo semanal — DECIDIDO em 08/12 pelo Wellington: MANTER, 1 por semana.** (Proposta antiga era pausar.) Continuar conferindo no Studio por que o YouTube mostra 1 view nos longos.
 - **Upgrade visual (maior aposta, custo alto):** a retenção (7 s) é o gargalo e os vídeos são desenhos simples feitos em código. Proposta: testar por 1 semana 1 Short/dia com imagens reais licenciadas (ex.: bancos gratuitos com licença comercial, como Pexels/Pixabay, sempre citando e editando) ou animação mais rica no 1º segundo. Custo: mudar o motor de vídeo e checar licenças; o acesso a esses sites a partir do ambiente da tarefa pode estar bloqueado. Ganho esperado: incerto, mas é a única alavanca que ainda não testamos para passar do público-semente.
 
 ## Para o Wellington fazer
