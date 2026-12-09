@@ -20,5 +20,27 @@
   "EFEITO STROOP": "EFECTO STROOP",
   "Segue a Maia: amanhã tem mais Ciência Bizarra! Agora tenta de novo...": "Sigue a Maia: ¡mañana hay más Ciencia Bizarra! Ahora inténtalo otra vez...",
   "Segue a Maia +": "Sigue a Maia +"
+ },
+ "en": {
+  "Faz o teste: fala a cor de cada palavra, não o que está escrito!": "Try it: say the color of each word, not what it says!",
+  "FALA A COR": "SAY COLORS",
+  "CIÊNCIA BIZARRA #28": "WEIRD SCIENCE #28",
+  "AZUL": "BLUE",
+  "VERDE": "GREEN",
+  "AMARELO": "YELLOW",
+  "VERMELHO": "RED",
+  "ROSA": "PINK",
+  "NÃO LEIA A PALAVRA!": "DON'T READ THE WORD!",
+  "Travou, né? Seu cérebro lê sozinho e atropela a cor.": "Got stuck, right? Your brain reads on its own and runs over the color.",
+  "TRAVOU?": "STUCK?",
+  "SEGUE A MAIA +": "FOLLOW MAIA +",
+  "VERMELHO?": "RED?",
+  "LER É AUTOMÁTICO": "READING IS AUTOMATIC",
+  "É o efeito Stroop, descrito em 1935. Seu cérebro é viciado em ler!": "It's the Stroop effect, described in nineteen thirty-five. Your brain is addicted to reading!",
+  "TEM NOME": "IT HAS A NAME",
+  "MAIS LENTO": "SLOWER",
+  "EFEITO STROOP": "STROOP EFFECT",
+  "Segue a Maia: amanhã tem mais Ciência Bizarra! Agora tenta de novo...": "Follow Maia for more Weird Science tomorrow! Now try it again...",
+  "Segue a Maia +": "Follow Maia +"
  }
 }
