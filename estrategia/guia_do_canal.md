@@ -4,66 +4,69 @@
 > A tarefa diária de vídeos deve ler a seção "ESTRATÉGIA DA SEMANA" abaixo antes de criar os vídeos.
 > Instagram do canal PT: conta DESATIVADA em 18/11/2026 — não publicar, não analisar, não propor nada para ele até o Wellington avisar.
 
-## ESTRATÉGIA DA SEMANA (atualizada em 2026-12-07)
+## ESTRATÉGIA DA SEMANA (atualizada em 2026-12-14)
 
-Vale de 08/12 a 14/12/2026. Mudar só o que está abaixo; o resto (formato v3, Shorts de 15–20 s, 4 Shorts/dia, avulsos de corpo humano) continua.
+Vale de 15/12 a 21/12/2026. Mudar só o que está abaixo; o resto (formato v3, Shorts de 15–20 s, 4 Shorts/dia, avulsos "Faz o teste") continua.
 
-Diagnóstico: os Shorts de 15–20 s subiram a % assistida (≈37% x ≈26%) e as views por Short (+13%: 1.025 x 909), mas o tempo médio em segundos ficou igual (7,1 s x 7,3 s) e NENHUM Short passou de 3.000 views (máx. 2.288). Quase todo Short para em ≈1.000 views: é o "público-semente" do YouTube; só passa disso quem segura atenção e gera interação (Creator Insider). Os 3 melhores avulsos da semana foram fatos que a pessoa CONFERE NO PRÓPRIO CORPO na hora: nariz/uma narina (2.288 views, 12 s médios — o dobro do canal), digital única (1.642, 8 s), cócegas (1.161, 8 s). Os piores foram fatos abstratos, sem imagem clara (2 metros de DNA 166; meio bilhão de neurônios na barriga 505).
+Diagnóstico: o "Faz o teste" FUNCIONOU no YouTube — avulsos de 08–10/12: 1.384 views em média (x 1.105 dos avulsos da semana anterior, +25%) e 9,5 s de tempo médio (x 7,1 s; meta era ≥ 9 s). O melhor Short da semana foi "salsicha de dedo" (2.059 views, 11 s). Ainda NENHUM Short passou de 3.000. Os testes feitos COM O CORPO (mãos, ouvidos, pé) foram melhor que os testes de ILUSÃO NA TELA: salsicha 2.059, voz com ouvidos tapados 1.535, pé que desenha o 6 1.351, anelar 1.267 x Stroop (ler a cor) 1.156 e ponto cego/bolinha 936. Os Bichos Insanos ficaram iguais (Parte 1 ≈1.120; Parte 2 ≈1.017 views e 7,75 s — a Parte 2 melhorou o tempo de 5,7 s para 7,75 s, mas não as views). Visualizado x deslizado e dados de 11–13/12 ainda não disponíveis no Metricool.
 
 ### Mudanças a aplicar (por ordem de impacto na meta do YouTube)
 
-1. **Avulsos "FAZ O TESTE" (prioridade 1).** Os avulsos das 14h e 16h passam a ser fatos do corpo que a pessoa consegue testar AGORA, sentada, em 5 segundos, sem risco (ex.: tapar uma narina; ponto cego do olho; tentar mexer só o dedo anelar; língua que não enrola; piscar sem perceber; ouvir a própria voz gravada; dedo que "some" na frente do olho; braço que "sobe sozinho" depois de empurrar a parede). Cada fato com fonte confiável; nunca conselho de saúde e nada que cause dor, tontura ou risco.
-   - 1º segundo: instrução na tela + fala ("TAPA UMA NARINA AGORA" / "Faz isso agora:"). Depois: o que acontece + por quê (1–2 frases) + virada da MAIA que volta ao começo (loop). 15–20 s.
-   - Título no YouTube: começar por "Faz o teste:" ou "Você..." (ex.: "Faz o teste: uma narina sua está FOLGANDO agora #shorts").
-   - Legenda/descrição: terminar com UMA pergunta para comentar ("Funcionou com você? Comenta SIM ou NÃO") — substitui o outro CTA nesses vídeos (máx. 1 CTA).
-   - Nunca repetir um teste já feito (nariz, cócegas, digital já foram) — ver `historico_temas.md`.
-   - Medir (14/12): tempo médio dos avulsos "teste" ≥ 9 s; média de views deles x avulsos sem teste; meta: 1 Short > 3.000 views; comentários por vídeo (hoje ≈1).
+1. **Avulsos "Faz o teste": só testes que a pessoa faz com o PRÓPRIO CORPO (prioridade 1).** Continuar com os 2 avulsos/dia (14h e 16h) no formato "Faz o teste", mas escolher testes em que a pessoa MEXE no corpo (mão, dedo, ouvido, nariz, pé, língua, respiração, voz) e sente o efeito na hora. Evitar testes que dependem só de olhar para a tela (ponto cego, Stroop, pós-imagem): usar no máximo 1 desses por semana.
+   - 1º segundo: a instrução na tela + fala ("JUNTA AS PONTAS DOS DEDOS AGORA"), com o desenho mostrando a mão/posição exata para imitar.
+   - Pausa curta (1–2 s) com contagem "3, 2, 1" na tela para a pessoa fazer junto — isso segura quem está fazendo o teste.
+   - Depois: o que aconteceu + por quê (1–2 frases) + virada da MAIA que volta ao começo (loop). 15–20 s.
+   - Título "Faz o teste: ..." e legenda com "Funcionou com você? Comenta SIM ou NÃO" (máx. 1 CTA) — manter.
+   - Nunca repetir teste já feito (ver `historico_temas.md`); só fatos com fonte; nada que cause dor, tontura, falta de ar ou risco (ex.: NÃO usar prender a respiração, girar até ficar tonto, apertar olho). Corpo humano só como curiosidade, nunca conselho de saúde.
+   - Medir (21/12): views médias dos avulsos "corpo" x "tela"; meta: média ≥ 1.400 e 1 Short > 3.000.
 
-2. **Gancho visual: 1º quadro legível + Parte 2 que funciona sozinha.**
-   - 1º quadro de TODO Short: um objeto concreto e reconhecível em meio segundo (a digital funcionou; o intestino abstrato não), + no máximo 3 palavras grandes com número ou "VOCÊ". Evitar desenho esquemático/abstrato no início.
-   - Parte 2: a maioria de quem vê a Parte 2 NÃO viu a Parte 1. Abrir com o fato mais forte da Parte 2 (nada de "continuando..."/"na Parte 1 eu falei") e só no fim dizer "a Parte 1 está no canal". Esta semana a Parte 2 teve 861 views e 5,6 s médios x Parte 1 1.048 e 6,3 s (no TikTok e no Facebook a Parte 2 também é igual ou pior).
-   - Bicho da série: só animal com superpoder FÁCIL de desenhar e de entender no 1º quadro (ex.: olho gigante, choque, soco, cocô em cubo funcionaram ≈1.050–1.140).
-   - Medir (14/12): views e tempo médio da Parte 2 x Parte 1.
+2. **Bichos Insanos com "ADIVINHA" (Parte 1 e Parte 2).** Levar a participação (o que funcionou no "Faz o teste") para a série de bichos: no 1º segundo a MAIA desafia ("ADIVINHA: que bicho faz isso?") mostrando só o superpoder (ex.: "um bicho que escuta com os PÉS"), com 2 opções desenhadas na tela (A ou B); a resposta vem em ≈6–8 s, depois o fato + virada (loop). 15–20 s.
+   - Título no YouTube: "Adivinha: que bicho ... ? (Parte 1)" / "(Parte 2)"; manter nome e número da série.
+   - Parte 2 continua funcionando sozinha (abre com o fato mais forte; "a Parte 1 está no canal" só no fim).
+   - Legenda: "Você acertou? Comenta A ou B 👇" (substitui o outro CTA, máx. 1).
+   - Medir (21/12): views e tempo médio da Parte 1 e da Parte 2 x esta semana (P1 ≈1.120 views/7 s; P2 ≈1.017/7,75 s).
 
-3. **Originalidade visível (política YPP — continua).** Manter a frase de opinião/comparação da MAIA em todo vídeo e variar abertura e legenda. NOVO: variar também a imagem — não usar o mesmo fundo/cor em 2 vídeos seguidos do mesmo dia e alternar a posição do desenho principal (cima/centro). O YouTube diz que conteúdo que "parece feito com template" ou "repetitivo para quem vê vários vídeos seguidos" não é monetizável (política de conteúdo inautêntico, 13/07/2026).
-   - Medir: nenhuma queda de views; canal pronto para a revisão humana.
+3. **Originalidade e transparência visíveis na descrição (política YPP).** A revisão humana do YPP olha títulos, descrições, o tema principal e os vídeos mais vistos/mais novos (respostas do @TeamYouTube de 28/11 citam "genérico ou repetitivo" e "insatisfatório"). Em TODO Short do YouTube, acrescentar ao fim da descrição 2 linhas curtas:
+   - "Fonte: <instituição ou estudo de onde vem o fato>" (ex.: "Fonte: Universidade de Oxford / revista Nature, 2019"); nunca inventar fonte — se não tiver fonte boa, trocar de fato.
+   - "A MAIA é uma apresentadora virtual: voz e desenhos feitos com IA, fatos conferidos em fontes científicas."
+   - Manter a frase de opinião/comparação da MAIA e variar fundo/cor/posição do desenho (regra da semana passada).
+   - Medir: nenhuma queda de views; canal pronto para revisão.
 
 ### Quantidade
-- 4 Shorts por dia no canal PT (Parte 1 às 10h, avulsos às 14h e 16h, Parte 2 às 18h). NÃO aumentar: cada Short a mais traz ≈1.000 views, mas aumenta o risco de "produzido em massa" na revisão do YPP.
-- Tecnologia Insana e Lugares Mortais continuam pausados no PT (no máximo 1 vez cada, se faltar tema).
+- 4 Shorts por dia no canal PT (Parte 1 às 10h, avulsos às 14h e 16h, Parte 2 às 18h). NÃO aumentar (risco de "produzido em massa" na revisão do YPP).
+- Vídeo longo semanal (decisão do Wellington, 08/12): manter 1 por semana. Próximo tema sugerido: compilação dos melhores "Faz o teste" ainda não usados no longo, OU "10 bichos e o superpoder deles — adivinha antes da MAIA" (usar o mesmo formato de participação).
+- Tecnologia Insana e Lugares Mortais continuam pausados no PT.
 
 ### O que manter
 - Shorts de 15–20 s, 1 fato + 1 virada, final em loop, mesma voz no dia; séries com nome e número.
-- Avulsos de corpo humano (funcionou: avulsos 1.096 views em média x 906 na semana anterior).
+- 1º quadro com objeto concreto e no máx. 3 palavras grandes; Parte 2 independente; variar fundo/cor.
 - Rótulo de IA SEMPRE ligado em todas as redes (YouTube isAiGeneratedContent, TikTok isAigc, Instagram ES/EN isAiGenerated).
 - Só fatos verificados; nada copiado de terceiros.
-- Vídeo longo semanal: ver "Decisões para o Wellington aprovar" (os longos aparecem com 1 view no YouTube).
 
 ### Alertas de política
-- **YouTube YPP (oficial, confirmado em 07/12):** a partir de 01/02/2027 canais NOVOS precisam de 1.000 inscritos + 20 mi views qualificadas de Shorts em 90 dias OU 8.000 h em 365 dias. Até 31/01/2027 vale 1.000 + 10 mi / 4.000 h. O YouTube não diz o que acontece com pedidos pendentes.
-- **YouTube — conteúdo inautêntico (13/07/2026):** não monetiza (1) conteúdo genérico/repetitivo/"feito com template", incluindo "conteúdo de IA feito com templates genéricos"; (2) conteúdo "feito só para chocar" ou repetitivo com animais em sofrimento; (3) persona de IA que se apresenta como especialista em saúde, finanças, direito ou política. A MAIA NUNCA dá conselho de saúde: corpo humano só como curiosidade (o "Faz o teste" não pode virar dica médica). Animais: evitar cenas de bicho sofrendo/sendo morto como foco.
-- **YouTube Shorts (01/10/2026):** a recomendação passou a priorizar conteúdo original; "narração que só descreve o que está na tela" e "mudanças em massa de template" não contam como original. Nossos desenhos e roteiros são próprios — manter a MAIA acrescentando opinião/comparação.
-- **Instagram ES/EN (02/12/2026, oficial via TechCrunch):** conteúdo de IA REALISTA sem rótulo perde recomendação, e perfis que repetem isso deixam de ser recomendados. A MAIA é desenho (estilizado, isento), mas manter isAiGenerated em todo post por precaução. No Facebook, o rótulo "AI creator" virou "AI-generated Page" (páginas com pessoas geradas por IA): páginas que rotulam não perdem alcance; as que não rotulam podem perder. Ver "Para o Wellington fazer".
-- **Banimento do Instagram PT:** ainda sem explicação oficial. A política nova de 02/12 trata de alcance, não de desativação. Por precaução nos ES/EN: sem posts quase iguais, sem ações em massa (seguir/curtir/DM).
+- **YouTube YPP (oficial, sem mudança desde 07/12):** até 31/01/2027 vale 1.000 inscritos + 10 mi views de Shorts em 90 dias OU 4.000 h em 12 meses. A partir de 01/02/2027, canais novos precisam de 1.000 + 20 mi em 90 dias OU 8.000 h em 365 dias. A AIR Media-Tech (não oficial) diz que pedidos enviados até 31/01 são avaliados pela regra antiga.
+- **YouTube segue tirando monetização de canais de IA/"faceless" (respostas do @TeamYouTube em 28/11):** motivos citados após revisão manual: "genérico ou repetitivo" e "insatisfatório ou desagradável". O revisor olha o tema principal, os vídeos mais vistos e mais novos, títulos, miniaturas, descrições e a seção "Sobre". Um canal negado só pode pedir de novo depois de 90 dias. Por isso: NÃO pedir o YPP antes de o canal estar com descrição/Sobre transparentes (ver "Para o Wellington fazer") e variedade real de formatos.
+- **YouTube — conteúdo inautêntico (13/07/2026):** não monetiza conteúdo de IA feito com templates genéricos, conteúdo só para chocar ou com animais em sofrimento, e persona de IA que se apresenta como especialista em saúde/finanças/direito/política. A MAIA nunca dá conselho de saúde.
+- **Instagram/Facebook (02/12/2026, Meta):** conteúdo de IA REALISTA sem rótulo perde recomendação; quem repete perde recomendação no perfil inteiro. Desenhos/animações são isentos, e conteúdo rotulado não perde alcance. Manter isAiGenerated nos Instagrams ES/EN. Ainda não há explicação oficial para a desativação do Instagram PT (a regra nova fala de alcance, não de desativação).
 - Temas proibidos: saúde com conselhos, finanças, política, notícias.
 - Nunca criar conta nova para substituir o Instagram PT sem o Wellington decidir.
 
-## PAINEL DA META YPP (atualizado em 2026-12-07)
+## PAINEL DA META YPP (atualizado em 2026-12-14)
 
 | Item | Valor |
 |---|---|
-| Inscritos YouTube | 145 (07/12); 104 em 28/11; 75 em 22/11; 35 em 16/11 |
-| Views acumuladas desde 10/11 | 83,4 mil até 04/12 (Metricool); ≈91 mil estimado até 06/12 (05–06/12 sem dado) |
-| Views nos últimos 90 dias | = acumulado (canal tem 27 dias) ≈91 mil (as "qualificadas" do YPP podem ser menos) |
-| Média views/dia última semana (30/11–04/12, dado disponível) | ≈4.010 (semana anterior 23–29/11: ≈3.900; +3%) |
-| Necessário para 10 mi até 08/02/2027 (63 dias) | ≈157 mil views/dia (≈39x o ritmo atual) |
-| Necessário para 10 mi até 31/01/2027 (antes da regra nova) | ≈180 mil views/dia |
-| Previsão 1.000 inscritos (ritmo ≈4,6/dia) | ≈junho/2027 |
-| Previsão 10 mi views no ritmo atual | ≈6,8 anos |
-| Nível intermediário (500 inscritos + 3 mi views/90 d) | 500 inscritos ≈ fim de fev/2027; 3 mi views exigiria ≈33 mil/dia |
+| Inscritos YouTube | 178 (13/12); 145 em 07/12; 104 em 28/11; 35 em 16/11 |
+| Views acumuladas desde 10/11 | 115,2 mil até 11/12 (Metricool); ≈126 mil estimado até 13/12 (12–13/12 sem dado) |
+| Views nos últimos 90 dias | = acumulado (canal tem 34 dias) ≈126 mil (as "qualificadas" do YPP podem ser menos) |
+| Média views/dia última semana (07–11/12, dado disponível) | ≈4.490 (≈5.350 sem o dia 07/12, que teve só 1.033); semana anterior 30/11–06/12: ≈4.200 (+7%) |
+| Necessário para 10 mi até 08/02/2027 (57 dias, contando hoje) | ≈173 mil views/dia (≈39x o ritmo atual; ≈32x sem o dia 07/12) |
+| Necessário para 10 mi até 31/01/2027 (antes da regra nova) | ≈203 mil views/dia |
+| Previsão 1.000 inscritos (ritmo ≈5,1/dia) | ≈fim de maio/2027 |
+| Previsão 10 mi views no ritmo atual | ≈6 anos |
+| Nível intermediário (500 inscritos + 3 mi views/90 d) | 500 inscritos ≈ meados de fev/2027; 3 mi views exigiria ≈33 mil/dia |
 | Status | MUITO ABAIXO |
 
-Motivo principal: cada Short recebe ≈1.000 views do público-semente e para; nenhum dos ≈110 Shorts passou de 2.300. Em canais novos, a média é ≈21% dos Shorts passando de 10 mil views (estudo vidIQ, jul/2026) — estamos em 0%. As views só crescem quando um Short "estoura"; por isso a prioridade é retenção nos 2 primeiros segundos.
+Motivo principal: cada Short recebe ≈1.000–1.400 views do público-semente e para; nenhum dos ≈140 Shorts passou de 2.300. O "Faz o teste" subiu views e retenção, mas ainda não fez nenhum Short "estourar". A meta de 08/02/2027 está fora de alcance; ver "Decisões para o Wellington aprovar".
 
 ## HISTÓRICO DE TESTES
 
@@ -80,8 +83,13 @@ Motivo principal: cada Short recebe ≈1.000 views do público-semente e para; n
 | 01–07/12/2026 | Shorts de 15–20 s (1 fato + virada) | Duração real 18–20 s. YouTube: tempo médio 7,1 s x 7,3 s (≈37% x ≈26% assistido), views/Short 1.025 x 909 (+13%), máx. 2.288 (nenhum > 3.000). TikTok: views/vídeo 357 x 305 (+17%). | Parcial: melhorou % e views/Short, mas não bateu a meta (≥10 s; 1 Short > 3.000). Manter |
 | 01–07/12/2026 | Avulsos = corpo humano; pausar Tecnologia/Lugares | YouTube: avulsos 1.096 views em média x 906 na semana anterior (+21%); top 3 da semana todos corpo humano "testável" (nariz 2.288, digital 1.642, cócegas 1.161) | Funcionou; manter e afunilar para "Faz o teste" |
 | 06/12/2026 | 3º vídeo longo (10 coisas que seu corpo faz, 10:45) | Facebook: 189 views no 1º dia; YouTube: sem dado (o de 29/11 segue com 1 view) | Inconclusivo (checar no Studio) |
-| 08–14/12/2026 | Avulsos "Faz o teste" (fato testável no próprio corpo) | (medir em 14/12: tempo médio ≥ 9 s; views x avulsos sem teste; 1 Short > 3.000) | — |
-| 08–14/12/2026 | 1º quadro legível + Parte 2 independente | (medir em 14/12: Parte 2 x Parte 1 em views e tempo médio) | — |
+| 08–14/12/2026 | Avulsos "Faz o teste" (fato testável no próprio corpo) | YouTube (08–10/12): 1.384 views em média x 1.105 dos avulsos anteriores (+25%); tempo médio 9,5 s x 7,1 s; máx. 2.059 (salsicha), nenhum > 3.000. Testes com o corpo > ilusões na tela (936–1.156). TikTok ≈360 views (igual); Facebook ≈215 (igual) | Funcionou no YouTube (2 de 3 metas); manter e afunilar para testes com o corpo |
+| 08–14/12/2026 | 1º quadro legível + Parte 2 independente | YouTube (08–10/12): Parte 2 1.017 views/7,75 s x Parte 1 1.122/7 s; semana anterior P2 886/5,7 s x P1 1.035/6,1 s. Tempo da P2 subiu, views quase iguais | Parcial: melhorou retenção da P2; manter |
+| 07/12/2026 | (anomalia) avulsos de 07/12 com 149 e 39 views e dia com só 1.033 views no YouTube; no EN, Shorts de 07–08/12 com 0–1 view | Postados com atraso (17:31/19:34); causa desconhecida | Checar no Studio |
+| 13/12/2026 | 4º vídeo longo (10 testes pra fazer no corpo, 11:25) | Facebook: 209 views no 1º dia; YouTube: sem dado | Inconclusivo |
+| 15–21/12/2026 | Avulsos "Faz o teste" só com o corpo (sem ilusão de tela) + contagem 3-2-1 | (medir em 21/12: média ≥ 1.400; 1 Short > 3.000) | — |
+| 15–21/12/2026 | Bichos Insanos "Adivinha" (A ou B) | (medir em 21/12: views/tempo médio P1 e P2 x 1.120/7 s e 1.017/7,75 s) | — |
+| 15–21/12/2026 | Fonte + aviso de IA na descrição do YouTube | (medir: sem queda de views) | — |
 
 ## IDEIAS PARA TESTAR DEPOIS (2026-11-16, copiadas de `ideias_para_testar_2026-11-16.md`)
 1. Volume no YouTube: aprovado pelo Wellington em 24/11 — 4 Shorts/dia, cada um com roteiro próprio.
@@ -92,16 +100,18 @@ Motivo principal: cada Short recebe ≈1.000 views do público-semente e para; n
 6. TikTok Creator Rewards: ≥ 60 s e 10 mil seguidores — não prioritário.
 7. Instagram: nome/número da série na legenda e capa.
 
-## Decisões para o Wellington aprovar (2026-12-07)
-- **Trocar a meta de data (repetido de 30/11, ainda sem resposta):** 10 mi views até 08/02/2027 está fora de alcance (≈39x abaixo) e a partir de 01/02/2027 o requisito dobra para 20 mi/8.000 h. Proposta: metas intermediárias — 1º Short com 10 mil views até 31/12; 500 inscritos até fev/2027 (libera recursos de fãs/Shopping); 1.000 inscritos até jun/2027. Custo: nenhum.
-- **Vídeo longo semanal — DECIDIDO em 08/12 pelo Wellington: MANTER, 1 por semana.** (Proposta antiga era pausar.) Continuar conferindo no Studio por que o YouTube mostra 1 view nos longos.
-- **Upgrade visual (maior aposta, custo alto):** a retenção (7 s) é o gargalo e os vídeos são desenhos simples feitos em código. Proposta: testar por 1 semana 1 Short/dia com imagens reais licenciadas (ex.: bancos gratuitos com licença comercial, como Pexels/Pixabay, sempre citando e editando) ou animação mais rica no 1º segundo. Custo: mudar o motor de vídeo e checar licenças; o acesso a esses sites a partir do ambiente da tarefa pode estar bloqueado. Ganho esperado: incerto, mas é a única alavanca que ainda não testamos para passar do público-semente.
+## Decisões para o Wellington aprovar (2026-12-14)
+- **Trocar a meta de data (repetido de 30/11 e 07/12, ainda sem resposta):** 10 mi views até 08/02/2027 exigiria ≈173 mil views/dia (≈39x o ritmo atual) e a partir de 01/02/2027 o requisito dobra para 20 mi/8.000 h. Proposta: metas intermediárias — 1º Short com 10 mil views até 31/12; 500 inscritos até fev/2027 (libera recursos de fãs/Shopping); 1.000 inscritos até jun/2027; e só pedir o YPP com o canal "revisável" (Sobre e descrições transparentes), porque uma negação trava novo pedido por 90 dias. Custo: nenhum.
+- **Upgrade visual (repetido de 07/12):** testar por 1 semana 1 Short/dia com animação mais rica no 1º segundo (movimento, zoom, mão que faz o gesto do teste) ou imagens licenciadas com edição própria. Custo: mexer no motor de vídeo; os sites de imagens podem estar bloqueados no ambiente da tarefa. Ganho esperado: incerto, mas é a alavanca ainda não testada para passar de ≈1.400 views.
+- **Canal EN no YouTube está subindo (novo):** 8,9 mil views em 07–11/12 (x 4,1 mil na semana anterior), com 3.124 views em 11/12 — passou o ES nesse dia. Se continuar, vale aplicar no EN as mesmas regras do PT (já segue o mesmo roteiro) e acompanhar se ele chega antes ao YPP. Custo: nenhum agora; só decidir se o EN também vira prioridade.
 
 ## Para o Wellington fazer
-- YouTube Studio > Conteúdo > vídeos longos de 22/11, 29/11 e 06/12: conferir se estão públicos, sem "conteúdo para crianças" e sem aviso/restrição (o Metricool mostra 1 view nos de 22/11 e 29/11).
-- YouTube Studio > Shorts > "Visualizado x Deslizado" do canal PT (o Metricool não traz): anotar a % dos 3 melhores (nariz, digital, cócegas) e de 3 comuns. Se a média estiver abaixo de ~60–70%, confirma que o problema é o 1º quadro.
-- YouTube Studio dos canais ES e EN: ver se há aviso de "conteúdo reutilizado"/restrição (o EN tem dias com 18–57 views; o ES voltou a ≈2.900 views/dia).
-- Facebook (PT, ES e EN): ativar o rótulo "AI-generated Page" na página, se aparecer a opção (novo desde 02/12; páginas que rotulam não perdem alcance).
+- **YouTube Studio > Personalização > "Sobre" do canal PT (e ES/EN):** escrever em 2–3 frases o que o canal é e como é feito (ex.: "A MAIA é uma apresentadora virtual. Os roteiros trazem fatos conferidos em fontes científicas; voz e desenhos são feitos com IA. Toda semana: Bichos Insanos, Ciência Bizarra e o Faz o teste."). O revisor do YPP lê essa seção.
+- YouTube Studio > Conteúdo: ver o que aconteceu em 07/12 (PT: avulsos com 149 e 39 views; EN: Shorts de 07–08/12 com 0–1 view) — se há aviso, restrição, "conteúdo para crianças" ou processamento travado.
+- YouTube Studio > vídeos longos de 22/11, 29/11, 06/12 e 13/12: conferir se estão públicos e sem restrição (o Metricool segue sem dados de views dos longos).
+- YouTube Studio > Shorts > "Visualizado x Deslizado": anotar a % do "salsicha de dedo" (2.059 views) e de 3 comuns. Abaixo de ~60–70% = problema no 1º quadro.
+- YouTube Studio dos canais ES e EN: ver se há aviso de "conteúdo reutilizado"/restrição.
+- Facebook (PT, ES e EN): ativar o rótulo "AI-generated Page", se aparecer a opção.
 - Instagram ES (@cuentamemaiacuriosidades) e EN (@tellmemaiafunfacts): ativar o rótulo de perfil "AI-generated profile".
-- Metricool da marca ES: o Instagram e o TikTok não retornam dados (seguidores 0/vazio) — conferir as conexões.
-- (Opcional) Criar no YouTube Studio uma playlist por série (Bichos Insanos, Ciência Bizarra). O recurso nativo de "séries de Shorts" (set/2026) é só para quem já está no YPP.
+- Metricool da marca ES: o Instagram e o TikTok continuam sem dados (0) — reconectar.
+- (Opcional) Criar playlists por série no YouTube Studio (Bichos Insanos, Ciência Bizarra, Faz o teste).
