@@ -96,7 +96,7 @@ def c_motivo(d, img, t, T):
     for sx in (-1, 1):  # setas E/D trocando de lado
         x0, x1 = 540 + sx * 120, 540 - sx * 120
         x = x0 + (x1 - x0) * a
-        rotulo(d, x, 690, "E" if sx < 0 else "D", 80, AMARELO, traduzir=False)
+        rotulo(d, x, 690, "E" if sx < 0 else "D", 80, AMARELO)
     k = pop(min(1, max(0, t - .5) / .4))
     if k > .05 and t < 2.6: rotulo(d, 540, 880, "MÃOS TROCADAS DE LADO", int(48 * k) + 1)
     k = pop(min(1, max(0, t - 2.6) / .4))
