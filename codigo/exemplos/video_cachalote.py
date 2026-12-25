@@ -135,7 +135,7 @@ def c_cerebro(d, img, t, T):
     k = ease(min(1, max(0, t - .4) / .6))
     if k > .05:
         cerebro(d, 330, 960, 150 * k, T)
-        rotulo(d, 330, 1150, "~9 KG", int(56 * k) + 1, (255, 255, 255), traduzir=False)
+        rotulo(d, 330, 1150, "~9 KG", int(56 * k) + 1, (255, 255, 255))
     k2 = ease(min(1, max(0, t - 1.4) / .5))
     if k2 > .05:
         cerebro(d, 820, 1000, 62 * k2, T)
